@@ -1,0 +1,5 @@
+{
+  "name": "급식 메이트 (School Meal Tracker)",
+  "description": "NEIS API를 활용하여 전국의 학교 급식 정보를 실시간으로 조회하고 확인할 수 있는 서비스입니다.",
+  "requestFramePermissions": []
+}
